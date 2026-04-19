@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="game-wrapper">
+            <header>
+                <h1>Tic Tac Toe</h1>
+                <p class="subtitle">Challenge Yourself</p>
+            </header>
+
+            <div class="game-info">
+                <div class="player-info">
+                    <span class="player-label">Player:</span>
+                    <span class="player-symbol">X</span>
+                </div>
+                <div class="score-board">
+                    <div class="score">
+                        <span class="score-label">You</span>
+                        <span class="score-value" id="playerScore">0</span>
+                    </div>
+                    <div class="score">
+                        <span class="score-label">Draws</span>
+                        <span class="score-value" id="drawScore">0</span>
+                    </div>
+                    <div class="score">
+                        <span class="score-label">AI</span>
+                        <span class="score-value" id="aiScore">0</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="status-message" id="statusMessage">Your Turn</div>
+
+            <div class="game-board">
+                <button class="cell" data-index="0"></button>
+                <button class="cell" data-index="1"></button>
+                <button class="cell" data-index="2"></button>
+                <button class="cell" data-index="3"></button>
+                <button class="cell" data-index="4"></button>
+                <button class="cell" data-index="5"></button>
+                <button class="cell" data-index="6"></button>
+                <button class="cell" data-index="7"></button>
+                <button class="cell" data-index="8"></button>
+            </div>
+
+            <div class="button-group">
+                <button class="btn btn-reset" id="resetBtn">New Game</button>
+                <button class="btn btn-clear" id="clearScoresBtn">Clear Scores</button>
+            </div>
+
+            <div class="game-mode">
+                <label for="modeToggle">Difficulty:</label>
+                <select id="modeToggle">
+                    <option value="easy">Easy</option>
+                    <option value="hard" selected>Hard</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
